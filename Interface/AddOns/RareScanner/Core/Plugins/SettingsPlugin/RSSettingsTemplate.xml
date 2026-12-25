@@ -1,0 +1,221 @@
+<?xml version="1.0"?>
+<Ui xmlns="http://www.blizzard.com/wow/ui/"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+
+	<Script file="RSSettingsSections.lua" />
+	<Script file="RSSettingsCheckBox.lua" />
+	<Script file="RSSettingsTextBox.lua" />
+	<Script file="RSOptionsColumn.lua" />
+
+	<Script file="Previews\RSScrollList.lua" />
+	<Script file="Previews\RSMapPreview.lua" />
+	<Script file="Previews\RSRoutePreview.lua" />
+	<Script file="Previews\RSTooltipPreview.lua" />
+	<Script file="Previews\RSTextEditor.lua" />
+	<Script file="Previews\RSOptionsPanel.lua" />
+	<Script file="Previews\RSCustomNpcList.lua" />
+
+	<Script file="Options\RSMapIconOptions.lua" />
+	<Script file="Options\RSSpawnSpotOptions.lua" />
+	<Script file="Options\RSRouteOptions.lua" />
+	<Script file="Options\RSMapTooltipOptions.lua" />
+	<Script file="Options\RSMapAnimationOptions.lua" />
+	<Script file="Options\RSMinimapIconOptions.lua" />
+	<Script file="Options\RSMinimapRouteOptions.lua" />
+	<Script file="Options\RSSoundOptions.lua" />
+	<Script file="Options\RSChatLinkOptions.lua" />
+	<Script file="Options\RSBlizzardIconOptions.lua" />
+	<Script file="Options\RSMapTimerOptions.lua" />
+	<Script file="Options\RSMapSearcherOptions.lua" />
+	<Script file="Options\RSTargetOptions.lua" />
+	<Script file="Options\RSScannerOptions.lua" />
+	<Script file="Options\RSTrackingOptions.lua" />
+	<Script file="Options\RSAlertOptions.lua" />
+	<Script file="Options\RSKeybindOptions.lua" />
+	<Script file="Options\RSMapWaypointOptions.lua" />
+	<Script file="Options\RSMapButtonOptions.lua" />
+	<Script file="Options\RSWaypointOptions.lua" />
+	<Script file="Options\RSTelemetryOptions.lua" />
+	<Script file="Options\RSMapReputationOptions.lua" />
+	<Script file="Options\RSMapGuideOptions.lua" />
+	<Script file="Options\RSMinimapOptions.lua" />
+	<Script file="Options\RSLootDisplayOptions.lua" />
+	<Script file="Options\RSCustomNpcOptions.lua" />
+	<Script file="Options\RSCustomNpcImportOptions.lua" />
+	<Script file="Options\RSEntityFilterOptions.lua" />
+	<Script file="Options\RSNpcFilterOptions.lua" />
+	<Script file="Options\RSContainerFilterOptions.lua" />
+	<Script file="Options\RSEventFilterOptions.lua" />
+	<Script file="Options\RSZoneFilterOptions.lua" />
+	<Script file="Options\RSLootFilterOptions.lua" />
+	<Script file="Options\RSChatOptions.lua" />
+	<Script file="Options\RSProfileOptions.lua" />
+	<Script file="Options\RSAboutOptions.lua" />
+
+	<Script file="Designer\RSDesignerControls.lua" />
+	<Script file="Designer\RSDesignerGallery.lua" />
+	<Script file="Designer\Options\RSDesignerThemeOptions.lua" />
+	<Script file="Designer\Options\RSDesignerFrameOptions.lua" />
+	<Script file="Designer\Options\RSDesignerThumbnailOptions.lua" />
+	<Script file="Designer\Options\RSDesignerTextOptions.lua" />
+	<Script file="Designer\Options\RSDesignerArrowOptions.lua" />
+	<Script file="Designer\Options\RSDesignerLootOptions.lua" />
+	<Script file="Designer\Options\RSDesignerButtonOptions.lua" />
+	<Script file="Designer\Options\RSDesignerPanelOptions.lua" />
+	<Script file="Designer\Options\RSDesignerTooltipOptions.lua" />
+	<Script file="Designer\Options\RSDesignerWantedOptions.lua" />
+	<Script file="Designer\RSDesignerHandlesMixin.lua" />
+	<Script file="Designer\RSDesignerMixin.lua" />
+
+	<Script file="RSSettingsMixin.lua" />
+
+	<Button name="RSSettingsMenuButtonTemplate" virtual="true">
+		<Size x="170" y="28" />
+		<Layers>
+			<Layer level="BACKGROUND">
+				<Texture parentKey="Background" setAllPoints="true">
+					<Color r="1" g="1" b="1" a="0.04" />
+				</Texture>
+			</Layer>
+			<Layer level="ARTWORK">
+				<Texture parentKey="Selected" setAllPoints="true" hidden="true">
+				</Texture>
+				<Texture parentKey="SelectedBar" hidden="true">
+					<Size x="3" />
+					<Anchors>
+						<Anchor point="TOPLEFT" />
+						<Anchor point="BOTTOMLEFT" />
+					</Anchors>
+				</Texture>
+				<Texture parentKey="Icon">
+					<Size x="26" y="26" />
+					<Anchors>
+						<Anchor point="LEFT" x="10" y="0" />
+					</Anchors>
+				</Texture>
+				<Texture parentKey="Toggle" hidden="true">
+					<Size x="16" y="16" />
+					<Anchors>
+						<Anchor point="RIGHT" x="-6" y="0" />
+					</Anchors>
+				</Texture>
+				<FontString parentKey="Label" inherits="GameFontNormal" justifyH="LEFT" wordwrap="false">
+					<Anchors>
+						<Anchor point="LEFT" relativeKey="$parent.Icon" relativePoint="RIGHT" x="8" y="0" />
+						<Anchor point="RIGHT" x="-24" y="0" />
+					</Anchors>
+				</FontString>
+			</Layer>
+		</Layers>
+		<HighlightTexture setAllPoints="true">
+			<Color r="1" g="1" b="1" a="0.08" />
+		</HighlightTexture>
+	</Button>
+
+	<Frame name="RSSettingsFrame" hidden="true" inherits="DefaultPanelFlatTemplate" mixin="RSSettingsMixin, RSDesignerMixin, RSDesignerHandlesMixin" enableMouse="true" movable="true" clampedToScreen="true" frameStrata="HIGH" parent="UIParent" topLevel="true">
+		<Size x="1265" y="720" />
+		<Anchors>
+			<Anchor point="CENTER" />
+		</Anchors>
+		<Frames>
+			<Button parentKey="CloseButton" inherits="UIPanelCloseButtonDefaultAnchors" />
+			<Frame parentKey="Menu">
+				<Size x="215" y="640" />
+				<Anchors>
+					<Anchor point="TOPLEFT" x="14" y="-32" />
+				</Anchors>
+				<Layers>
+					<Layer level="ARTWORK">
+						<FontString parentKey="NoResults" inherits="GameFontDisable">
+							<Size x="190" y="0" />
+							<Anchors>
+								<Anchor point="TOP" x="0" y="-50" />
+							</Anchors>
+						</FontString>
+					</Layer>
+				</Layers>
+				<Frames>
+					<EditBox parentKey="Search" inherits="SearchBoxTemplate" autoFocus="false">
+						<Size x="194" y="22" />
+						<Anchors>
+							<Anchor point="TOPLEFT" x="13" y="-7" />
+						</Anchors>
+					</EditBox>
+					<ScrollFrame parentKey="Scroll">
+						<Anchors>
+							<Anchor point="TOPLEFT" x="1" y="-32" />
+							<Anchor point="BOTTOMRIGHT" x="-1" y="1" />
+						</Anchors>
+						<ScrollChild>
+							<Frame parentKey="Content">
+								<Size x="213" y="1" />
+							</Frame>
+						</ScrollChild>
+					</ScrollFrame>
+					<EventFrame parentKey="ScrollBar" inherits="MinimalScrollBar">
+						<Anchors>
+							<Anchor point="TOPLEFT" relativePoint="TOPRIGHT" x="1" y="-33" />
+							<Anchor point="BOTTOMLEFT" relativePoint="BOTTOMRIGHT" x="1" y="2" />
+						</Anchors>
+					</EventFrame>
+				</Frames>
+			</Frame>
+			<Frame parentKey="Options">
+				<Size x="390" y="640" />
+				<Anchors>
+					<Anchor point="TOPLEFT" relativeKey="$parent.Menu" relativePoint="TOPRIGHT" x="10" y="0" />
+				</Anchors>
+				<Frames>
+					<ScrollFrame parentKey="Scroll">
+						<Anchors>
+							<Anchor point="TOPLEFT" x="10" y="-10" />
+							<Anchor point="BOTTOMRIGHT" x="-10" y="10" />
+						</Anchors>
+						<ScrollChild>
+							<Frame parentKey="Content">
+								<Size x="1" y="1" />
+							</Frame>
+						</ScrollChild>
+					</ScrollFrame>
+					<EventFrame parentKey="ScrollBar" inherits="MinimalScrollBar">
+						<Anchors>
+							<Anchor point="TOPLEFT" relativePoint="TOPRIGHT" x="1" y="-2" />
+							<Anchor point="BOTTOMLEFT" relativePoint="BOTTOMRIGHT" x="1" y="2" />
+						</Anchors>
+					</EventFrame>
+				</Frames>
+			</Frame>
+			<Frame parentKey="Toolbar">
+				<Size y="26" />
+				<Anchors>
+					<Anchor point="TOPLEFT" relativeKey="$parent.Options" relativePoint="TOPRIGHT" x="10" y="0" />
+					<Anchor point="TOPRIGHT" x="-14" y="-32" />
+				</Anchors>
+			</Frame>
+			<Frame parentKey="Canvas" clipChildren="true">
+				<Anchors>
+					<Anchor point="TOPLEFT" relativeKey="$parent.Toolbar" relativePoint="BOTTOMLEFT" x="0" y="-6" />
+					<Anchor point="BOTTOMRIGHT" x="-14" y="48" />
+				</Anchors>
+			</Frame>
+			<Frame parentKey="Footer">
+				<Size y="30" />
+				<Anchors>
+					<Anchor point="BOTTOMLEFT" x="14" y="10" />
+					<Anchor point="BOTTOMRIGHT" x="-14" y="10" />
+				</Anchors>
+			</Frame>
+		</Frames>
+		<Scripts>
+			<OnLoad method="OnLoad" />
+			<OnShow method="OnShow" />
+			<OnHide method="OnHide" />
+			<OnEvent method="OnEvent" />
+			<OnKeyDown method="OnKeyDown" />
+			<OnDragStart method="OnDragStart" />
+			<OnDragStop method="OnDragStop" />
+		</Scripts>
+	</Frame>
+</Ui>

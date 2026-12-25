@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\..\FrameXML\UI.xsd">
+
+  <Script file="RSSearchMixin.lua"/>
+  
+  <EditBox name="RSSearchBoxTemplate" inherits="SearchBoxTemplate" letters="200" virtual="true">
+	<Size x="190" y="20" />
+	<Layers>
+		<Layer level="BACKGROUND" textureSubLevel="-1">
+			<Texture>
+				<Anchors>
+					<Anchor point="TOPLEFT" x="-3" y="-2" />
+					<Anchor point="BOTTOMRIGHT" x="-2" y="2" />
+				</Anchors>
+				<Color r="0.05" g="0.04" b="0.03" a="0.75" />
+			</Texture>
+		</Layer>
+	</Layers>
+  </EditBox>
+  
+  <Frame name="WorldMapRSSearchTemplate" frameStrata="HIGH" mixin="RSSearchMixin" virtual="true">
+	<Size x="190" y="32" />
+	<Frames>
+		<EditBox parentKey="EditBox" inherits="RSSearchBoxTemplate" mixin="RSSearchBoxMixin">
+			<Anchors>
+				<Anchor point="CENTER" />
+			</Anchors>
+			<Scripts>
+				<OnEnterPressed method="OnEnterPressed" />
+				<OnEnter method="OnMouseEnter" />
+				<OnLeave method="OnMouseLeave" />
+			</Scripts>
+		</EditBox>
+	</Frames>
+	<Scripts>
+		<OnLoad method="OnLoad" />
+		<OnShow method="OnShow" />
+	</Scripts>
+  </Frame>
+  
+</Ui>

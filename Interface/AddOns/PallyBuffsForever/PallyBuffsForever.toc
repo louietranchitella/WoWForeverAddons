@@ -1,0 +1,37 @@
+## Interface: 16001
+## Title: |cfff58cbaPally Buffs|r |cfd9b9b9bForever|r
+## Notes: Paladin buff planning, casting widget, and PallyPower assignments for WoW Forever.
+## Author: Ony
+## Version: 0.2.57
+## OptionalDeps: PallyPower
+## SavedVariables: PallyBuffsForeverDB
+## AllowLoadGameType: camelot
+## X-Compatible-With: forever
+## IconTexture: Interface\AddOns\PallyBuffsForever\Media\AddonIcon
+
+Flavor.lua
+Blessings/Rules.lua
+Blessings/PaladinCaps.lua
+SpecDetect.lua
+Roster.lua
+Blessings/Overrides.lua
+Blessings/Solver.lua
+Blessings/Auras.lua
+Blessings/LiveAuras.lua
+Blessings/Schedule.lua
+Blessings/Plan.lua
+Blessings/WidgetVM.lua
+Blessings/PanelVM.lua
+Blessings/GridEdit.lua
+Blessings/Interop.lua
+Blessings/PallyPowerSync.lua
+Blessings/PeerSync.lua
+Blessings/Whisper.lua
+Casting.lua
+SecureCast.lua
+UITheme.lua
+SettingsUI.lua
+Panel.lua
+ClassFlyout.lua
+Widget.lua
+Core.lua

@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: PaladinTrackerForever
+## Notes: Displays Consecration, Holy Strike, Judgement and Exorcism cooldowns as well as the active Seal buff duration centered below your character.
+## Author: Jensok
+## Version: 1.11
+## SavedVariables: PaladinTrackerForeverDB
+## IconTexture: Interface\AddOns\PaladinTrackerForever\icon
+
+Locales\enUS.lua
+Locales\deDE.lua
+Locales\frFR.lua
+Locales\esES.lua
+Locales\ptBR.lua
+SpellData.lua
+Talents.lua
+Options.lua
+Tracker.lua
+Core.lua
+Config.lua

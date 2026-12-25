@@ -1,0 +1,9 @@
+## Interface: 16001, 16000, 11506
+## Title: Anti Sell Lock Mini
+## Notes: Blocks accidental item selling with Alt+Click. Saves choices across logouts!
+## Notes-deDE: Blockiert den versehentlichen Verkauf von Gegenständen per Alt+Klick. Speichert die Auswahl dauerhaft!
+## Author: pommespmc
+## Version: 1.1.0
+## SavedVariables: AntiSellLockDB
+
+main.lua
